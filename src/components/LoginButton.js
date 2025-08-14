@@ -10,7 +10,7 @@ const LoginButton = () => {
   console.log("Auth0 Client ID:", process.env.REACT_APP_AUTH0_CLIENT_ID);
   console.log(
     "Redirect URI:",
-    process.env.REACT_APP_REDIRECT_URI || window.location.origin
+    process.env.REACT_APP_REDIRECT_URI || window.location.origin + "/callback"
   );
 
   return (

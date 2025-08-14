@@ -13,7 +13,8 @@ root.render(
       clientId={process.env.REACT_APP_AUTH0_CLIENT_ID}
       authorizationParams={{
         redirect_uri:
-          process.env.REACT_APP_REDIRECT_URI || window.location.origin,
+          process.env.REACT_APP_REDIRECT_URI ||
+          window.location.origin + "/callback", // Ensure the redirect URI includes the callback path
       }}
     >
       <App />
