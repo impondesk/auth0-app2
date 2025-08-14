@@ -24,3 +24,17 @@
 2025-08-14T03:12:13.032Z - DocumentEventHandler - INFO - All text editors closed, reset selected table
 2025-08-14T03:12:13.057Z - DocumentEventHandler - INFO - Active Text Editor does not contain Zingle CSV, reset selected table
 2025-08-14T03:12:14.004Z - DocumentEventHandler - INFO - All text editors closed, reset selected table
+2025-08-14T03:45:39.117Z - DocumentEventHandler - INFO - Active Text Editor does not contain Zingle CSV, reset selected table
+2025-08-14T03:47:46.137Z - DocumentEventHandler - INFO - All text editors closed, reset selected table
+2025-08-14T03:47:46.219Z - DocumentEventHandler - INFO - Active Text Editor does not contain Zingle CSV, reset selected table
+2025-08-14T03:48:36.970Z - DocumentEventHandler - INFO - All text editors closed, reset selected table
+2025-08-14T03:48:37.058Z - DocumentEventHandler - INFO - Active Text Editor does not contain Zingle CSV, reset selected table
+2025-08-14T03:48:44.819Z - DocumentEventHandler - INFO - All text editors closed, reset selected table
+2025-08-14T03:48:44.867Z - DocumentEventHandler - INFO - Active Text Editor does not contain Zingle CSV, reset selected table
+2025-08-14T03:49:05.557Z - DocumentEventHandler - INFO - All text editors closed, reset selected table
+2025-08-14T03:49:05.605Z - DocumentEventHandler - INFO - Active Text Editor does not contain Zingle CSV, reset selected table
+2025-08-14T03:49:08.540Z - DocumentEventHandler - INFO - All text editors closed, reset selected table
+2025-08-14T03:49:08.600Z - DocumentEventHandler - INFO - Active Text Editor does not contain Zingle CSV, reset selected table
+2025-08-14T03:49:19.635Z - DocumentEventHandler - INFO - All text editors closed, reset selected table
+2025-08-14T03:49:19.677Z - DocumentEventHandler - INFO - Active Text Editor does not contain Zingle CSV, reset selected table
+2025-08-14T03:49:20.738Z - DocumentEventHandler - INFO - All text editors closed, reset selected table
