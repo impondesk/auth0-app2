@@ -38,3 +38,7 @@
 2025-08-14T03:49:19.635Z - DocumentEventHandler - INFO - All text editors closed, reset selected table
 2025-08-14T03:49:19.677Z - DocumentEventHandler - INFO - Active Text Editor does not contain Zingle CSV, reset selected table
 2025-08-14T03:49:20.738Z - DocumentEventHandler - INFO - All text editors closed, reset selected table
+2025-08-14T03:53:32.599Z - DocumentEventHandler - INFO - Active Text Editor does not contain Zingle CSV, reset selected table
+2025-08-14T03:57:07.823Z - DocumentEventHandler - INFO - All text editors closed, reset selected table
+2025-08-14T03:57:11.336Z - DocumentEventHandler - INFO - Active Text Editor does not contain Zingle CSV, reset selected table
+2025-08-14T03:57:45.677Z - DocumentEventHandler - INFO - All text editors closed, reset selected table
